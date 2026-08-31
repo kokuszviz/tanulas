@@ -1,0 +1,2 @@
+# tanulas
+elso kodolasi gyakorlatok
